@@ -53,7 +53,7 @@ pull requests and commits. See the [benchmark report](https://github.com/diffver
 Or let it set itself up, from the repository you want to gate:
 
 ```bash
-pip install "git+https://github.com/diffverdict/diffverdict.git@v7.3.0"
+pip install "git+https://github.com/diffverdict/diffverdict.git@v7.3.1"
 diffverdict init      # detects your CI, writes the pipeline file, lists what's left
 ```
 
