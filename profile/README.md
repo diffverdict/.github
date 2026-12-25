@@ -25,7 +25,7 @@ sign-up needed.**
 
 1. **Understand the change.** Files are classified (code, tests, docs, config, generated), comments
    are masked, moved code is recognised, and user input is traced to dangerous sinks.
-2. **Score six pillars.** Security (~60 rules), risk and blast radius, testing, code quality,
+2. **Score six pillars.** Security (~75 rules), risk and blast radius, testing, code quality,
    AI hygiene (pasted chat output, stubs, placeholder keys, fake tests) and documentation & intent.
 3. **Decide.** A weighted score plus gates that can only make the decision stricter, with a pass
    threshold that rises with the change's risk. The details:
@@ -53,7 +53,7 @@ pull requests and commits. See the [benchmark report](https://github.com/diffver
 Or let it set itself up, from the repository you want to gate:
 
 ```bash
-pip install "git+https://github.com/diffverdict/diffverdict.git@v7.5.0"
+pip install "git+https://github.com/diffverdict/diffverdict.git@v7.7.0"
 diffverdict init      # detects your CI, writes the pipeline file, lists what's left
 ```
 
@@ -68,10 +68,10 @@ diffverdict init      # detects your CI, writes the pipeline file, lists what's 
 ## DiffVerdict Cloud
 
 Everything above is free and works without an account. **DiffVerdict Cloud** at
-**[diffverdict.com](https://diffverdict.com)** is the hosted service on the same engine, for teams with
-many repositories: one central policy per project that a pull request can't loosen, waivers that expire,
-review history and analytics (AI-assisted vs human-written changes), webhooks and Slack alerts, badges, SSO
-and an audit log. **It opens soon**: sign-up will be at [diffverdict.com](https://diffverdict.com). Any
+**[diffverdict.com](https://diffverdict.com)** is the hosted service on the same engine, for individual developers:
+one central policy per project that a pull request can't loosen, waivers that expire, review history and
+analytics (AI-assisted vs human-written changes), webhooks, badges, Slack
+alerts, privacy mode and an audit log. **It opens soon**: sign-up will be at [diffverdict.com](https://diffverdict.com). Any
 integration switches to it by setting two variables.
 
 ## Community
