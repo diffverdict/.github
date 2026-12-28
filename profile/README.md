@@ -71,8 +71,8 @@ Everything above is free and works without an account. **DiffVerdict Cloud** at
 **[diffverdict.com](https://diffverdict.com)** is the hosted service on the same engine, for individual developers:
 one central policy per project that a pull request can't loosen, waivers that expire, review history and
 analytics (AI-assisted vs human-written changes), webhooks, badges, Slack
-alerts, privacy mode and an audit log. **It opens soon**: sign-up will be at [diffverdict.com](https://diffverdict.com). Any
-integration switches to it by setting two variables.
+alerts, privacy mode and an audit log. **It is open**: [create a free account](https://diffverdict.com/app#/signup). Slack alerts,
+privacy mode and the audit log aren't part of the free plan. Any integration switches to it by setting two variables.
 
 ## Community
 
